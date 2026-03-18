@@ -82,7 +82,7 @@
     "title-case": "3.0.3",
     "unionfs": "4.5.4",
     "uuid": "10.0.0",
-    "yargs": "17.7.2"
+    "yargs": "18.0.0"
   },
   "devDependencies": {
     "@babel/cli": "7.26.4",
